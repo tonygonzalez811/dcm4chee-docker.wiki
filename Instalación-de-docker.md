@@ -23,7 +23,7 @@ Asegúrese de que está a punto de instalar desde el repositorio de Docker en lu
 
 Debería ver una salida similar a la siguiente:
 
-`` Output of apt-cache policy docker-engine
+``` Output of apt-cache policy docker-engine
 docker-engine:
   Installed: (none)
   Candidate: 1.11.1-0~xenial
@@ -31,7 +31,7 @@ docker-engine:
      1.11.1-0~xenial 500
         500 https://apt.dockerproject.org/repo ubuntu-xenial/main amd64 Packages
      1.11.0-0~xenial 500
-        500 https://apt.dockerproject.org/repo ubuntu-xenial/main amd64 Packages ``
+        500 https://apt.dockerproject.org/repo ubuntu-xenial/main amd64 Packages ```
         
 Observe que docker-engine no está instalado, pero el candidato para la instalación es del repositorio de Docker para Ubuntu 16.04. El número de versión de docker-engine puede ser diferente.
 
