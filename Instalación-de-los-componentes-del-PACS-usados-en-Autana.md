@@ -1,1 +1,0 @@
-Paso a Paso para la instalación del PACS dcm4chee y el visor OHIF en Ubuntu Server 16.04
