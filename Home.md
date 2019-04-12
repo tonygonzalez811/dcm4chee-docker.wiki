@@ -1,1 +1,1 @@
-Welcome to the dcm4chee-docker wiki!
+[Primer paso](https://github.com/tonygonzalez811/dcm4chee-docker/wiki/1.--Instalación-de-docker)
