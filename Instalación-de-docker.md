@@ -5,35 +5,30 @@ Pero primero, vamos a actualizar la base de datos de paquetes:
 
 ```
 sudo apt-get update
-
 ```
 
 Ahora vamos a instalar Docker. Agregue la clave GPG para el repositorio oficial de Docker al sistema:
 
 ```
 sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
-
 ```
 
 Agregue el repositorio Docker a fuentes APT:
 
 ```
 sudo apt-add-repository 'deb https://apt.dockerproject.org/repo ubuntu-xenial main'
-
 ```
 
 Actualice la base de datos de paquetes, con los paquetes Docker desde el repositorio recién agregado:
 
 ```
 sudo apt-get update
-
 ```
 
 Asegúrese de que está a punto de instalar desde el repositorio de Docker en lugar del repositorio predeterminado de Ubuntu 16.04:
 
 ```
 apt-cache policy docker-engine
-
 ```
 
 Debería ver una salida similar a la siguiente:
@@ -56,14 +51,12 @@ Por último, instale Docker:
 
 ```
 sudo apt-get install -y docker-engine
-
 ```
 
 Docker ahora debe estar instalado, el daemon iniciado, y el proceso habilitado para iniciar en el arranque. Compruebe que se está ejecutando:
 
 ```
 sudo systemctl status docker
-
 ```
 
 La salida debe ser similar a la siguiente, mostrando que el servicio está activo y en ejecución:
@@ -74,8 +67,7 @@ Output
    Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
    Active: active (running) since Sun 2016-05-01 06:53:52 CDT; 1 weeks 3 days ago
      Docs: https://docs.docker.com
- Main PID: 749 (docker)
- 
+ Main PID: 749 (docker) 
 ```
  
 La instalación de Docker ahora le ofrece no sólo el servicio Docker (daemon), sino también la utilidad de línea de comandos docker o el cliente Docker. Exploraremos cómo utilizar el comando docker más adelante en este tutorial.
