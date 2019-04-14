@@ -57,6 +57,11 @@ server {
     }
 }
 ```
+agreguemos:
+
+<span style="color:blue">auth_basic "Restricted Content";</span>
+
+<span style="color:blue">auth_basic_user_file /etc/nginx/.htpasswd;</span>
 
 ```
 server {
@@ -70,8 +75,8 @@ server {
 
     location / {
         try_files $uri $uri/ =404;
-        **auth_basic "Restricted Content";**
-        **auth_basic_user_file /etc/nginx/.htpasswd;**
+        auth_basic "Restricted Content";
+        auth_basic_user_file /etc/nginx/.htpasswd;
     }
 }
 ```
